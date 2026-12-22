@@ -11,7 +11,7 @@ import { closeModal, initModalFromTemplate, openModal, showMessage } from '../ut
  * TODO: Замените на ваш URL после настройки. Инструкция: docs/google-apps-script-setup.md
  */
 const GOOGLE_APPS_SCRIPT_URL =
-  'https://script.google.com/macros/s/AKfycbymTm1w1UVoPYBb00F6Qw3A4MqXmBnV1dx7RxLbuvKd6sDxoRBXsDscBJTsZ998OhVC/exec';
+  'https://script.google.com/macros/s/AKfycbwjn07RJaRZl0w3X99nhFVhgie7yjqkehY62Facryp-MwYfJhuXOtbTDtMPS-EGruyS/exec';
 
 /** Ключ localStorage для сохранения email пользователя. */
 const STORAGE_KEY_EMAIL = 'benex-journal-order-email';
